@@ -1,6 +1,6 @@
 {
   "name": "@runnane/node-red-contrib-modbus",
-  "version": "0.0.7",
+  "version": "0.0.8",
   "private": false,
   "description": "The all in one Modbus TCP and Serial contribution package for Node-RED. Hacked version for dupline. Do not use!",
   "dependencies": {
@@ -47,8 +47,7 @@
       "Modbus-Flex-Connector": "modbus/modbus-flex-connector.js",
       "Modbus-IO-Config": "modbus/modbus-io-config.js",
       "Modbus-Response-Filter": "modbus/modbus-response-filter.js",
-      "Modbus-Flex-Sequencer": "modbus/modbus-flex-sequencer.js",
-      "Modbus-Flex-Fc": "modbus/modbus-flex-fc.js"
+      "Modbus-Flex-Sequencer": "modbus/modbus-flex-sequencer.js"
     }
   },
   "author": "Klaus Landsdorf <klaus.landsdorf@bianco-royal.de>",
