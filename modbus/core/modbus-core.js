@@ -7,7 +7,7 @@ var de = de || {
         }
     }
 };
-de.biancoroyal.modbus.core.internalDebug = de.biancoroyal.modbus.core.internalDebug || require("debug")("contribModbus:core"), de.biancoroyal.modbus.core.ObjectID = de.biancoroyal.modbus.core.ObjectID || require("bson").ObjectID, de.biancoroyal.modbus.core.getObjectId = function () {
+de.biancoroyal.modbus.core.internalDebug = de.biancoroyal.modbus.core.internalDebug || require("debug")("contribModbus:core"), de.biancoroyal.modbus.core.ObjectID = de.biancoroyal.modbus.core.ObjectID || require("bson").ObjectId, de.biancoroyal.modbus.core.getObjectId = function () {
     return new de.biancoroyal.modbus.core.ObjectID
 }, de.biancoroyal.modbus.core.getOriginalMessage = function (e, o) {
     var r = e.get(o.payload.messageId || o.messageId);
