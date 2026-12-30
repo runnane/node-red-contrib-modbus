@@ -1,6 +1,6 @@
 {
   "name": "@runnane/node-red-contrib-modbus",
-  "version": "0.0.8",
+  "version": "0.0.9",
   "private": false,
   "description": "The all in one Modbus TCP and Serial contribution package for Node-RED. Hacked version for dupline. Do not use!",
   "dependencies": {
